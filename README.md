@@ -9,5 +9,5 @@ Manually sorting hundreds of downloaded PDFs, images, and setup files wastes tim
 1. Make sure Python 3 is installed on your machine.
 2. Run the script:
    ```bash
-Hello.py
+ python Hello.py
    ```
